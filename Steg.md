@@ -1,1 +1,1 @@
-![รูปโปร](./image/chismas.png)
+![รูปโปร](./image/tanakit.png)
