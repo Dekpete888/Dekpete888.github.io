@@ -26,7 +26,7 @@ ssh user@192.168.x.x -p 2222
 
 **WSL**  
 
-![who](./assets/Screenshot%202026-12-26%20101920.png)  
+![who](./image/wsl.png)  
 
 
 
