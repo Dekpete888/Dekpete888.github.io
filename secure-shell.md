@@ -32,7 +32,7 @@ ssh user@192.168.x.x -p 2222
 
 **cent-OS**  
 
-![who](./assets/4dba2988-f0d0-41c6-a0b4-167b686a43f9.jpg)  
+![who](./image/cent-OS.png)  
 
 
 
