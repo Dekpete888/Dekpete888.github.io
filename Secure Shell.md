@@ -18,7 +18,7 @@ ssh user@192.168.x.x -p 2222
 
 \## Add Users
 
-!\[adduser](./assets/users-add.png)
+!\[adduser](./image/users-add.png)
 
 
 
