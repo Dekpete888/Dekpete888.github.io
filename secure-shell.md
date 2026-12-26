@@ -38,31 +38,31 @@ ssh user@192.168.x.x -p 2222
 
 **Easy ssh**  
 
-![who](./assets/957926029\_1111481945244165\_6092965718651865666\_n.jpg)  
+![who](./image/Easy-ssh.png)  
 
 
 
-\*\*Termius\*\*  
+**Termius**  
 
-![who](./assets/957154186\_2902905146747163\_6398918732128553333\_n.jpg)  
+![who](./image/Termius.png)  
 
 
 
 ## ssh from android application (Termius)
 
-![ssh-android](./assets/ssh-androi.png)
+![ssh-android](./image/ssh-androi.png)
 
 
 
 ## ssh from IOS application (Easy ssh)
 
-![ssh-ios](./assets/ssh-ios.jpg)
+![ssh-ios](./image/ssh-ios.jpg)
 
 
 
 ## ssh from cent-OS
 
-![ssh-ios](./assets/ssh-cent.png)
+![ssh-ios](./image/ssh-cent.png)
 
 
 
